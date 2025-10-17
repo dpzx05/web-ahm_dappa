@@ -1,0 +1,37 @@
+<?php
+session_start();
+
+function isLoggedIn() {
+    return isset($_SESSION['user_id']);
+}
+
+function isAdmin() {
+    return isset($_SESSION['role']) && $_SESSION['role'] === 'admin';
+}
+
+function redirectIfNotLoggedIn() {
+    if (!isLoggedIn()) {
+        header("Location: login.php");
+        exit();
+    }
+}
+
+function redirectIfNotAdmin() {
+    if (!isAdmin()) {
+        header("Location: index.php");
+        exit();
+    }
+}
+
+function getUsername() {
+    return isset($_SESSION['username']) ? $_SESSION['username'] : 'Guest';
+}
+
+// Fungsi baru: cek apakah perlu redirect untuk aksi tertentu
+function requireLoginForAction() {
+    if (!isLoggedIn()) {
+        header("Location: login.php");
+        exit();
+    }
+}
+?>
