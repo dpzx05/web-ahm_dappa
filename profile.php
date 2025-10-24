@@ -344,7 +344,6 @@ if (isset($_POST['action']) && $_POST['action'] == 'update_password') {
     <div class="right">
         <nav>
             <a href="index.php">🏠 Beranda</a>
-            <a href="profile.php">👤 Profile</a>
             <a href="keranjang.php">🛒 Keranjang</a>
             <a href="lihat_pesanan.php">📦 Pesanan</a>
             <?php if (isset($_SESSION['user_id'])): ?>

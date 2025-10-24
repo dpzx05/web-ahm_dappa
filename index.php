@@ -317,17 +317,17 @@ h2 {
 <header>
     <div class="left">
         <img src="Logo.png" alt="Logo DHM">
-        <h3>DHM</h3>
+        <h3>DHM - Home</h3>
     </div>
     <div class="center">
         <?php if (isAdmin()): ?>
             <nav><a href="tambah.php">+ Tambah Data</a></nav>
             <nav><a href="admin_users.php">👥 Kelola User</a></nav>
+            <nav><a href="neksimin.php"> Dashboard Admin</a></nav>
         <?php endif; ?>
     </div>
     <div class="right">
         <nav>
-               <a href="index.php">🏠 Beranda</a>
             
             <?php if (isLoggedIn()): ?>
                 <a href="profile.php">👤 Profile</a>

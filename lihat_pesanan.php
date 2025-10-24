@@ -343,7 +343,6 @@ function tgl_indo($tanggal) {
             <a href="index.php">🏠 Beranda</a>
             <a href="profile.php">👤 Profile</a>
             <a href="keranjang.php">🛒 Keranjang</a>
-            <a href="lihat_pesanan.php">📦 Pesanan</a>
             <?php if (isset($_SESSION['user_id'])): ?>
                 <a href="logout.php" style="color: #ffcc00;">🔒 Logout (<?= htmlspecialchars($_SESSION['role']) ?>)</a>
             <?php else: ?>

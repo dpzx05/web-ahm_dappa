@@ -174,7 +174,7 @@ th {
     <div class="right">
         <nav>
             <a href="index.php">🏠 Beranda</a>
-            <a href="admin_dashboard.php">📊 Admin</a>
+            <a href="neksimin.php">📊 Neksmini</a>
             <a href="logout.php">🚪 Logout</a>
             <img src="pal.png" alt="Logo pal">
         </nav>

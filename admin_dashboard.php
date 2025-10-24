@@ -223,7 +223,7 @@ nav a:hover {
     <div class="right">
         <nav>
             <a href="index.php">🏠 Beranda</a>
-            <a href="admin_dashboard.php">📊 Admin</a>
+            <a href="neksimin.php">📊 Neksmini</a>
             <a href="logout.php">🚪 Logout</a>
             <img src="pal.png" alt="Logo pal">
         </nav>
@@ -298,13 +298,6 @@ nav a:hover {
                 <p>Semua stok aman</p>
             <?php endif; ?>
         </div>
-    </div>
-    
-    <div class="quick-actions">
-        <a href="tambah.php" class="action-btn">➕ Tambah Motor</a>
-        <a href="kelola_motor.php" class="action-btn">🏍️ Kelola Motor</a>
-        <a href="kelola_user.php" class="action-btn">👥 Kelola User</a>
-        <a href="kelola_pesanan.php" class="action-btn">📦 Kelola Pesanan</a>
     </div>
 </div>
 

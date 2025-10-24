@@ -315,6 +315,7 @@ function format_tanggal($tanggal) {
     <div class="right">
         <nav>
             <a href="profile.php">👤 Profile</a>
+            <a href="neksimin.php">📊 Neksmini</a>
             <a href="logout.php" style="color: #ffcc00;">
                 🔒 Logout (<?= htmlspecialchars(getUsername()) ?>)
             </a>
